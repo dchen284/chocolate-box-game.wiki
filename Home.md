@@ -5,7 +5,7 @@ TileConnect is a single-player game.
 # Notes
 * DB Schema: https://github.com/dchen284/dchen-capstone/wiki/Database-Schema
 * API Routes: https://github.com/dchen284/dchen-capstone/wiki/API-Routes
-* Frontend Routes and Wireframes: https://github.com/dchen284/dchen-capstone/wiki/Frontend-Routes-&-Wireframes
+* Frontend Routes and Wireframes: https://github.com/dchen284/dchen-capstone/wiki/Frontend-Routes-and-Wireframes
 * MVP Feature List:
 1) Game Display and Game Logic
 2) Recording a Play Session (Create, Read, Delete)
