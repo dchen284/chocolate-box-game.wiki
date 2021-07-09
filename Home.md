@@ -1,6 +1,6 @@
-Welcome to the dchen-capstone wiki!
+Welcome to the chocolate-box-game wiki!
 
-TileConnect is a single-player game.
+Chocolate-Box-Game is a single-player game.
 
 # Notes
 * DB Schema: https://github.com/dchen284/dchen-capstone/wiki/Database-Schema
