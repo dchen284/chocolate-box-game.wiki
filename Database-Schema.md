@@ -1,39 +1,41 @@
-![Imgur](https://i.imgur.com/3NF1pEa.png)
+![Imgur](https://i.imgur.com/KDj0P68.png)
 
 ```
 Table Users {
   id int [pk, increment] 
   username varchar
-  hashedPassword varbinary
-  currentSessionId int
+  hashed_password varbinary
+  current_session_id int
 }
 
-Table FavoritePlayers {
+Table favorited_by {
   id int [pk, increment]
-  ownerId int [ref: > Users.id]
-  favoriteId int [ref: > Users.id]
+  owner_id int [ref: > Users.id]
+  favorite_id int [ref: > Users.id]
 }
 
 Table PlaySessions {
   id int [pk, increment]
   score int
   moves varchar
-  userId int [ref: > Users.id]
-  boardId int [ref: > Boards.id]
+  tiles varchar
+  user_id int [ref: > Users.id]
+  board_id int [ref: > Boards.id]
   timestamp timestamp
 }
 
 Table Comments {
   id int [pk, increment]
-  userId int [ref: > Users.id]
-  playSessionId int [ref: > PlaySessions.id]
+  user_id int [ref: > Users.id]
+  play_session_id int [ref: > PlaySessions.id]
   body varchar
   timestamp timestamp
 }
 
 Table Boards {
   id int [pk, increment]
-  initialBoardSetup varchar
+  initial_board_setup varchar
+  initial_tiles varchar
   timestamp timestamp
 }
 ```
