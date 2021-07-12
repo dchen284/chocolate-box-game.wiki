@@ -7,15 +7,15 @@
 # Boards
 
 * /boards [GET] - Get all Boards (to show on the Boards page)
-* /boards/<board_id> [GET] - Get a specific Board (for updating on the Home page)
+* /boards/<board_id>/play_session [GET] - Get Play Sessions belonging to that board (for the leaderboard of that Board)
 
 # Users
 
-* /users [GET] - Get all users (for the leaderboard)
 * /users/<user_id>/favorite_players [GET] - Get all Favorite Players for a given user.
 * /users/<user_id>/favorite_players [POST] - Add a new Favorite Player for a given user.
 * /users/<user_id>/favorite_players/<favorite_player_id> [DELETE] - Delete a new Favorite Player for a given user.
 * /users/<user_id>/play_sessions [GET] - Get all Play Sessions for a given user.
+* /users/<user_id>/play_sessions [POST] - Add a new Play Session for a given user.
 
 # Play Sessions
 
